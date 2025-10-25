@@ -1,6 +1,8 @@
-﻿using Microsoft.Build.Locator; // Para encontrar MSBuild
+using Microsoft.Build.Locator; // Para encontrar MSBuild
 using Microsoft.CodeAnalysis; // Roslyn
 using Microsoft.CodeAnalysis.CSharp.Syntax; // Para nodos de C# (clases, etc.)
+using Microsoft.CodeAnalysis.MSBuild; // Para trabajar con soluciones y proyectos
+using System.CommandLine; // CLI moderno para .NET
 using System.Text;
 class Program
 {
